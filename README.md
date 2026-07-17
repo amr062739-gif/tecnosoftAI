@@ -7,7 +7,7 @@ tecnosoft-web/
 ├── index.html      ← الصفحة والمحتوى (HTML)
 ├── styles.css      ← التنسيقات المخصصة (CSS)
 ├── script.js       ← السلايدر، الشات بوت، التفاعلات (JavaScript)
-└── images/
+└── 
     ├── logo.png     ← شعار الشركة (خلفية شفافة)
     └── slide-XX.jpg ← صور السلايدر وكروت الكورسات
 ```
